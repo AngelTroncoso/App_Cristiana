@@ -1,0 +1,6 @@
+{
+  "name": "Jesús Primero",
+  "description": "Una herramienta digital de estudio bíblico centrada en la hermenéutica 'Jesús Primero' con exégesis JFB, modo offline-first y acompañamiento espiritual con IA de Consuelo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
